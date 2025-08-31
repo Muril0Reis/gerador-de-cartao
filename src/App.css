@@ -3,7 +3,7 @@ body {
   font-family: 'Inter', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-image: url('C:\Users\muril\OneDrive\Desktop\Pastas VSC\react\gerador-de-cartao\background.jpg');
+  background-image: url(../public/background.jpg);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
